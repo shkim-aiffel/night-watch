@@ -1,0 +1,7 @@
+name: 당직
+description: 깨어나면 저장소를 처음부터 읽는다. 적힌 것이 아는 전부다.
+runs:
+  using: composite
+  steps:
+    - run: python3 "$GITHUB_ACTION_PATH/watch.py"
+      shell: bash
